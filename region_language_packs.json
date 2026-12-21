@@ -1,0 +1,63 @@
+{
+  "selection_order": [
+    "detected_language",
+    "detected_script",
+    "region_fallback"
+  ],
+  "always_available": [
+    "en"
+  ],
+  "regions": {
+    "east_up_bihar": {
+      "packs": [
+        "hi"
+      ],
+      "also_possible": [
+        "Bhojpuri",
+        "Awadhi",
+        "Maithili",
+        "Magahi"
+      ]
+    },
+    "delhi_north": {
+      "packs": [
+        "hi",
+        "pa",
+        "ur"
+      ],
+      "also_possible": [
+        "Rajasthani",
+        "Haryanvi"
+      ]
+    },
+    "west_central": {
+      "packs": [
+        "hi",
+        "mr",
+        "gu"
+      ],
+      "also_possible": [
+        "Malvi",
+        "Nimadi"
+      ]
+    },
+    "south": {
+      "packs": [
+        "ta",
+        "te",
+        "kn",
+        "ml"
+      ]
+    },
+    "bengal_odisha": {
+      "packs": [
+        "bn",
+        "or"
+      ],
+      "also_possible": [
+        "Nepali",
+        "Santali"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "east_up_bihar": ["gorakhpur", "deoria", "basti", "gonda", "varanasi", "ballia", "azamgarh", "patna", "muzaffarpur", "gopalganj", "mau", "ghazipur", "jaunpur", "ayodhya", "lucknow", "sitapur", "chandauli", "vaishali", "madhepura", "begusarai", "गोरखपुर", "देवरिया", "वाराणसी", "पटना"],
+  "delhi_north": ["delhi", "new delhi", "north delhi", "south delhi", "east delhi", "west delhi", "central delhi", "north east delhi", "north west delhi", "south east delhi", "south west delhi", "shahdara", "jaipur", "jodhpur", "ludhiana", "chandigarh", "जयपुर", "दिल्ली"],
+  "west_central": ["pune", "mumbai", "mumbai suburban", "nagpur", "indore", "bhopal", "ahmedabad", "chhindwara", "hoshangabad", "narmadapuram", "ujjain", "betul", "harda", "gwalior", "पुणे", "मुंबई", "इंदौर", "भोपाल"],
+  "south": ["chennai", "coimbatore", "madurai", "bengaluru", "bengaluru urban", "bangalore", "bangalore urban", "kochi", "ernakulam", "hyderabad", "चेन्नई", "बेंगलुरु", "हैदराबाद"],
+  "bengal_odisha": ["kolkata", "howrah", "darjeeling", "paschim bardhaman", "cuttack", "khordha", "khurda", "कोलकाता", "हावड़ा"]
+}

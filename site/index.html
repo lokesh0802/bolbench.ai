@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An independent pilot for measuring speech recognition across Indian district groups.">
+  <title>BolBench · Every voice deserves to be heard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="shell nav">
+    <a class="brand" href="./" aria-label="BolBench home"><span class="brand-icon">ब</span> BolBench<span class="dot">.</span></a>
+    <nav aria-label="Main navigation"><a href="#results">Results</a><a href="#number-review">Number review</a><a href="#method">Method</a><a href="https://github.com/AI4Bharat/IndicVoices">Dataset ↗</a></nav>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <div><p class="eyebrow"><span class="status-dot"></span> INDEPENDENT SPEECH RECOGNITION PILOT</p>
+        <h1>Three languages.<br>Many voices.<br><em>How well do we listen?</em></h1>
+        <p class="intro">300 recordings in Hindi, Tamil and Bengali. Four speech recognition engines. A small experiment in how well each one captures what people say.</p>
+        <a class="button" href="#results">Explore the results <span>↓</span></a>
+      </div>
+      <aside class="signal-card" aria-label="Benchmark status">
+        <p class="eyebrow">BOL / बोल / TO SPEAK</p>
+        <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="card-label" id="gap-label">WER RANGE ACROSS GROUPS</p>
+        <p class="big-number" id="gap">—</p>
+        <p id="gap-detail">Waiting for a measured run. No benchmark results have been published yet.</p>
+        <div class="card-footer">REAL AUDIO. VISIBLE METHODS. HONEST LIMITS.</div>
+      </aside>
+    </section>
+    <div id="notice" class="notice" role="status">No results yet. The benchmark is ready to run.</div>
+    <section class="stats" aria-label="Run coverage">
+      <div><strong id="clip-count">—</strong><span>clips per engine</span></div>
+      <div><strong id="region-count">—</strong><span>populated regions</span></div>
+      <div><strong id="engine-count">—</strong><span>engines compared</span></div>
+      <div><strong id="speaker-count">—</strong><span>speakers across groups</span></div>
+    </section>
+    <section id="results" class="section">
+      <div class="section-heading"><div><p class="eyebrow">01 / THE SCORES</p><h2 id="scores-heading">Averages are just the start.</h2></div><p>WER measures word errors.<br>Lower is better; it can exceed 100%.</p></div>
+      <div class="table-wrap"><table><caption class="sr-only">Model leaderboard on the same audio clips</caption><thead><tr><th scope="col">Model</th><th scope="col">Clips</th><th scope="col">WER ↓</th></tr></thead><tbody id="leaderboard"><tr><td colspan="3" class="empty">No measured scores yet.</td></tr></tbody></table></div>
+      <p class="small">WER compares full transcripts. For number words such as “सौ” versus “100”, see the separate <a href="#number-review">provisional number review</a> below.</p>
+    </section>
+    <section class="section" id="region-section" hidden>
+      <div class="section-heading"><div><p class="eyebrow">02 / A CLOSER LOOK</p><h2>Listen region by region.</h2></div><p>District metadata groups the clips.<br>It does not prove a speaker's accent.</p></div>
+      <div class="table-wrap"><table id="region-table"><caption class="sr-only">Word error rate by district group</caption></table></div>
+      <details><summary>View the shareable heatmap</summary><img id="heatmap" alt="Word error rate heatmap by region and engine" loading="lazy"></details>
+    </section>
+    <section class="section" id="number-review">
+      <div class="section-heading"><div><p class="eyebrow">03 / HYBRID NUMBER REVIEW</p><h2>Provisional Number Match Rate</h2></div><p>Text-only judgments on a selected subset.<br>Audio review is still needed.</p></div>
+      <p class="small">Rules selected 82 candidate clips from saaras:v4 output. An external LLM marked 22 as having no reference number, leaving 60 number candidates. This selection can favor saaras:v4. Match rate = clips labelled as a number match ÷ 60. This is not Digit-Token F1 or verified audio accuracy.</p>
+      <div class="table-wrap"><table><caption class="sr-only">Provisional number verdicts on 60 candidate clips</caption><thead><tr><th scope="col">Model</th><th scope="col">Match</th><th scope="col">Mismatch</th><th scope="col">Uncertain / invalid</th><th scope="col">Provisional match rate</th></tr></thead><tbody>
+        <tr><td>saaras:v4</td><td>55</td><td>4</td><td>1</td><td>91.7%</td></tr>
+        <tr><td>gemini-3.5-transcribe</td><td>44</td><td>11</td><td>5</td><td>73.3%</td></tr>
+        <tr><td>whisper-large-v3-turbo</td><td>16</td><td>15</td><td>29</td><td>26.7%</td></tr>
+        <tr><td>Whisper small (local)</td><td>11</td><td>13</td><td>36</td><td>18.3%</td></tr>
+      </tbody></table></div>
+      <p class="small">Uncertain cases remain in the denominator and are not counted as matches. One verdict for gemini-3.5-transcribe used an invalid label. Some words, such as “एक”, may mean “a” instead of the number one. These judgments came from an external LLM reading text. Human audio verification is pending.</p>
+    </section>
+    <section class="section" id="method">
+      <p class="eyebrow">04 / HOW IT WORKS</p><h2>Small enough to understand.<br>Open enough to check.</h2>
+      <div class="method-grid"><article><span>01</span><h3>Select the recordings</h3><p>Stream IndicVoices, keep 2–15 second clips by default, group known districts, and cap clips per speaker. Report missing groups.</p></article><article><span>02</span><h3>Run each model</h3><p>Transcribe the same clips with whisper-large-v3-turbo, gemini-3.5-transcribe, saaras:v4 and Whisper small. Keep predictions and model settings so the run can be checked.</p></article><article><span>03</span><h3>Count the differences</h3><p>Compare words and pool word errors. The number review uses a separate selected subset and provisional text judgments. Show sample sizes with every score.</p></article></div>
+      <div class="limits"><h3>A pilot, with limits.</h3><p>District is a rough proxy for accent. Topic, speakers, language, recording quality and spelling can influence scores. This experiment does not isolate accent as a cause, estimate statistical significance, or test live calls. Its Hindi, Tamil and Bengali sample is not all-India coverage.</p></div>
+    </section>
+  </main>
+  <footer class="shell"><a class="brand" href="./">BolBench.</a><p>Built independently. Inspired by <a href="https://benchmarks.cekura.ai/">Cekura's public benchmarks</a>; not affiliated with Cekura.<br>Data: <a href="https://huggingface.co/datasets/ai4bharat/IndicVoices">AI4Bharat IndicVoices</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://arxiv.org/abs/2403.01926">Paper</a></p></footer>
+</body>
+</html>
