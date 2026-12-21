@@ -13,7 +13,7 @@ function cell(row, text, tag = "td") {
 
 async function loadResults() {
   try {
-    const response = await fetch("results.json");
+    const response = await fetch("summary.json");
     if (response.status === 404) return;
     if (!response.ok) throw new Error("Report unavailable");
     const result = await response.json();
@@ -70,9 +70,9 @@ async function loadResults() {
     }
     table.append(regionBody);
     byId("region-section").hidden = false;
-    byId("heatmap").src = "heatmap.png";
+    byId("heatmap").src = "wer_heatmap.png";
   } catch {
-    byId("notice").textContent = "Results could not be loaded. Serve this folder with a local web server, or check that results.json is valid.";
+    byId("notice").textContent = "Results could not be loaded. Check that summary.json is present.";
   }
 }
 

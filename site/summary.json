@@ -1,0 +1,351 @@
+{
+  "demo": false,
+  "partial": false,
+  "compared_clips": 300,
+  "region_counts": {
+    "east_up_bihar": 60,
+    "delhi_north": 60,
+    "west_central": 60,
+    "south": 60,
+    "bengal_odisha": 60
+  },
+  "speaker_counts": {
+    "east_up_bihar": 28,
+    "delhi_north": 29,
+    "west_central": 23,
+    "south": 28,
+    "bengal_odisha": 30
+  },
+  "engines": [
+    "groq",
+    "gemini",
+    "sarvam",
+    "local"
+  ],
+  "leaderboard": [
+    {
+      "engine": "sarvam",
+      "model": "saaras:v4",
+      "clips": 300,
+      "reference_words": 5259,
+      "word_errors": 1003,
+      "wer": 0.19072066932876972,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 106
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-transcribe",
+      "clips": 300,
+      "reference_words": 5259,
+      "word_errors": 1409,
+      "wer": 0.2679216581099068,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 74
+    },
+    {
+      "engine": "groq",
+      "model": "whisper-large-v3-turbo",
+      "clips": 300,
+      "reference_words": 5259,
+      "word_errors": 3351,
+      "wer": 0.6371933827723902,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 42
+    },
+    {
+      "engine": "local",
+      "model": "small",
+      "clips": 300,
+      "reference_words": 5259,
+      "word_errors": 5506,
+      "wer": 1.0469671040121695,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 22
+    }
+  ],
+  "regions": [
+    {
+      "engine": "groq",
+      "region": "east_up_bihar",
+      "clips": 60,
+      "reference_words": 1013,
+      "word_errors": 416,
+      "wer": 0.4106614017769003,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 13
+    },
+    {
+      "engine": "groq",
+      "region": "delhi_north",
+      "clips": 60,
+      "reference_words": 1430,
+      "word_errors": 507,
+      "wer": 0.35454545454545455,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 9
+    },
+    {
+      "engine": "groq",
+      "region": "west_central",
+      "clips": 60,
+      "reference_words": 913,
+      "word_errors": 396,
+      "wer": 0.43373493975903615,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 2
+    },
+    {
+      "engine": "groq",
+      "region": "south",
+      "clips": 60,
+      "reference_words": 779,
+      "word_errors": 808,
+      "wer": 1.0372272143774068,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 16
+    },
+    {
+      "engine": "groq",
+      "region": "bengal_odisha",
+      "clips": 60,
+      "reference_words": 1124,
+      "word_errors": 1224,
+      "wer": 1.0889679715302492,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 2
+    },
+    {
+      "engine": "gemini",
+      "region": "east_up_bihar",
+      "clips": 60,
+      "reference_words": 1013,
+      "word_errors": 280,
+      "wer": 0.2764067127344521,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 19
+    },
+    {
+      "engine": "gemini",
+      "region": "delhi_north",
+      "clips": 60,
+      "reference_words": 1430,
+      "word_errors": 303,
+      "wer": 0.21188811188811188,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 13
+    },
+    {
+      "engine": "gemini",
+      "region": "west_central",
+      "clips": 60,
+      "reference_words": 913,
+      "word_errors": 250,
+      "wer": 0.2738225629791895,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 8
+    },
+    {
+      "engine": "gemini",
+      "region": "south",
+      "clips": 60,
+      "reference_words": 779,
+      "word_errors": 394,
+      "wer": 0.5057766367137355,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 19
+    },
+    {
+      "engine": "gemini",
+      "region": "bengal_odisha",
+      "clips": 60,
+      "reference_words": 1124,
+      "word_errors": 182,
+      "wer": 0.1619217081850534,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 15
+    },
+    {
+      "engine": "sarvam",
+      "region": "east_up_bihar",
+      "clips": 60,
+      "reference_words": 1013,
+      "word_errors": 220,
+      "wer": 0.21717670286278382,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 25
+    },
+    {
+      "engine": "sarvam",
+      "region": "delhi_north",
+      "clips": 60,
+      "reference_words": 1430,
+      "word_errors": 238,
+      "wer": 0.16643356643356644,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 16
+    },
+    {
+      "engine": "sarvam",
+      "region": "west_central",
+      "clips": 60,
+      "reference_words": 913,
+      "word_errors": 166,
+      "wer": 0.18181818181818182,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 17
+    },
+    {
+      "engine": "sarvam",
+      "region": "south",
+      "clips": 60,
+      "reference_words": 779,
+      "word_errors": 256,
+      "wer": 0.3286264441591784,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 25
+    },
+    {
+      "engine": "sarvam",
+      "region": "bengal_odisha",
+      "clips": 60,
+      "reference_words": 1124,
+      "word_errors": 123,
+      "wer": 0.1094306049822064,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 23
+    },
+    {
+      "engine": "local",
+      "region": "east_up_bihar",
+      "clips": 60,
+      "reference_words": 1013,
+      "word_errors": 838,
+      "wer": 0.8272458045409674,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 5
+    },
+    {
+      "engine": "local",
+      "region": "delhi_north",
+      "clips": 60,
+      "reference_words": 1430,
+      "word_errors": 953,
+      "wer": 0.6664335664335664,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 3
+    },
+    {
+      "engine": "local",
+      "region": "west_central",
+      "clips": 60,
+      "reference_words": 913,
+      "word_errors": 881,
+      "wer": 0.9649507119386638,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 1
+    },
+    {
+      "engine": "local",
+      "region": "south",
+      "clips": 60,
+      "reference_words": 779,
+      "word_errors": 1439,
+      "wer": 1.847240051347882,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 12
+    },
+    {
+      "engine": "local",
+      "region": "bengal_odisha",
+      "clips": 60,
+      "reference_words": 1124,
+      "word_errors": 1395,
+      "wer": 1.241103202846975,
+      "entity_f1": null,
+      "reference_number_clips": 0,
+      "reference_numbers": 0,
+      "predicted_numbers": 1
+    }
+  ],
+  "gaps": [
+    {
+      "engine": "groq",
+      "best_region": "delhi_north",
+      "worst_region": "bengal_odisha",
+      "best_wer": 0.35454545454545455,
+      "worst_wer": 1.0889679715302492,
+      "gap_points": 73.44225169847947
+    },
+    {
+      "engine": "gemini",
+      "best_region": "bengal_odisha",
+      "worst_region": "south",
+      "best_wer": 0.1619217081850534,
+      "worst_wer": 0.5057766367137355,
+      "gap_points": 34.38549285286822
+    },
+    {
+      "engine": "sarvam",
+      "best_region": "bengal_odisha",
+      "worst_region": "south",
+      "best_wer": 0.1094306049822064,
+      "worst_wer": 0.3286264441591784,
+      "gap_points": 21.9195839176972
+    },
+    {
+      "engine": "local",
+      "best_region": "delhi_north",
+      "worst_region": "south",
+      "best_wer": 0.6664335664335664,
+      "worst_wer": 1.847240051347882,
+      "gap_points": 118.08064849143153
+    }
+  ]
+}
